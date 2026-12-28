@@ -1,0 +1,59 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="f-tr" viewBox="0 0 30 20"><rect width="30" height="20" fill="#e30a17"/><circle cx="11" cy="10" r="5" fill="#fff"/><circle cx="12.3" cy="10" r="4" fill="#e30a17"/><path fill="#fff" d="m16.4 10 3.6-1.2-2.2 3.1V8.1l2.2 3.1Z"/></symbol>
+  <symbol id="f-en" viewBox="0 0 30 20"><rect width="30" height="20" fill="#012169"/><path d="M0 0l30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0l30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.4"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6"/><path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="3.4"/></symbol>
+  <symbol id="f-de" viewBox="0 0 30 20"><rect width="30" height="6.67" fill="#000"/><rect y="6.67" width="30" height="6.67" fill="#dd0000"/><rect y="13.33" width="30" height="6.67" fill="#ffce00"/></symbol>
+</svg>
+<div class="loading" id="aLoad">BOZKURT HUKUK</div>
+
+<section class="auth hide" id="aLogin">
+  <form class="acard" id="loginForm" autocomplete="on">
+    <img src="{{base}}assets/logo.png" alt="Bozkurt Hukuk" id="lgLogo">
+    <h1>Yönetici Paneli</h1>
+    <p class="sub">Site içeriğini yönetmek için giriş yapın.</p>
+    <label class="fld"><span>Kullanıcı adı</span><input class="in" id="lgUser" autocomplete="username" required></label>
+    <label class="fld"><span>Şifre</span><input class="in" id="lgPass" type="password" autocomplete="current-password" required></label>
+    <button class="gb full" type="submit" id="lgBtn">Giriş Yap</button>
+    <p class="msg" id="lgMsg" role="alert"></p>
+    <button class="ob" type="button" id="lgReset">Şifremi unuttum</button>
+  </form>
+</section>
+
+<section class="auth hide" id="aChange">
+  <form class="acard" id="chForm">
+    <img src="{{base}}assets/logo.png" alt="Bozkurt Hukuk">
+    <h1>Bu Cihazı Tanıtın</h1>
+    <p class="sub">Bu cihazda ilk giriş. Bir kullanıcı adı ve şifre belirleyin, erişim anahtarını yapıştırın. Anahtar bu cihazda şifrenizle kilitlenir.</p>
+    <label class="fld"><span>Kullanıcı adı</span><input class="in" id="chUser" autocomplete="username" required></label>
+    <label class="fld"><span>Şifre</span><input class="in" id="chNew" type="password" autocomplete="new-password" required><small>En az 10 karakter.</small></label>
+    <label class="fld"><span>Şifre (tekrar)</span><input class="in" id="chNew2" type="password" autocomplete="new-password" required></label>
+    <label class="fld"><span>Erişim anahtarı</span><input class="in" id="chKey" type="password" autocomplete="off" spellcheck="false" required><small>“github_pat_” ile başlar. Anahtarı kimseyle paylaşmayın.</small></label>
+    <button class="gb full" type="submit" id="chBtn">Kaydet ve Devam Et</button>
+    <p class="msg" id="chMsg" role="alert"></p>
+  </form>
+</section>
+
+<div class="app hide" id="aApp">
+  <aside class="side" id="side">
+    <div class="brand"><img src="{{base}}assets/logo.png" alt="Bozkurt Hukuk" id="sdLogo"><small>YÖNETİCİ PANELİ</small></div>
+    <nav id="sideNav" style="display:contents"></nav>
+    <div class="sp"></div>
+    <a class="nb" href="{{base}}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Siteyi Görüntüle</a>
+    <button class="nb" type="button" id="logout"><svg viewBox="0 0 24 24"><path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h10" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Çıkış Yap</button>
+  </aside>
+  <main class="main">
+    <div class="top">
+      <h2 id="secTitle"></h2>
+      <div class="lsw" id="lsw">Düzenleme dili
+        <div class="fl">
+          <button type="button" data-el="tr" class="on"><svg><use href="#f-tr"/></svg>TR</button>
+          <button type="button" data-el="en"><svg><use href="#f-en"/></svg>EN</button>
+          <button type="button" data-el="de"><svg><use href="#f-de"/></svg>DE</button>
+        </div>
+      </div>
+      <span class="dirty hide" id="dirty">Kaydedilmemiş değişiklik</span>
+      <button class="gb" type="button" id="save">Kaydet</button>
+    </div>
+    <div class="content" id="content"></div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>

@@ -1,0 +1,537 @@
+{
+  "v": 1,
+  "brand": {
+    "logo": "/media/u/mxekj2xm-cbad74c9004963de.png",
+    "hero": "/media/u/mxejxpim-424933a7814f30fb.jpg",
+    "p2bg": "/assets/dosima.jpg"
+  },
+  "quote": {
+    "text": {
+      "tr": "Avukatlar tarih boyu köle kullanmadılar ama hiçbir zaman efendileri de olmadı.",
+      "en": "Throughout history lawyers never kept slaves, yet they never had masters either.",
+      "de": "Anwälte hielten nie Sklaven, aber sie hatten auch nie Herren."
+    },
+    "by": "Molierac",
+    "desc": {
+      "tr": "Bozkurt Hukuk ve Danışmanlık, kurucusu Av. Duygu Bozkurt'un 2001 yılından bu yana sürdürdüğü mesleki birikimle, yurt içi ve yurt dışı uyuşmazlıklarda dava takibi ve hukuki danışmanlık hizmeti veren bir hukuk bürosudur. Büroda avukatlık ve arabuluculuk hizmetlerinin yanı sıra hukuki konularda bilimsel mütalaa hazırlanmaktadır.",
+      "en": "Bozkurt Law and Consultancy is a law office that provides litigation and legal consultancy services in domestic and international disputes, drawing on the professional experience its founder, Attorney Duygu Bozkurt, has built up since 2001. In addition to legal representation and mediation services, the office prepares scholarly opinions on legal matters.",
+      "de": "Bozkurt Recht und Beratung ist eine Anwaltskanzlei, die Prozessvertretung und Rechtsberatung bei Streitigkeiten im In- und Ausland anbietet. Grundlage ist die Berufserfahrung, die ihre Gründerin, Rechtsanwältin Duygu Bozkurt, seit 2001 gesammelt hat. Neben anwaltlicher Vertretung und Mediation werden in der Kanzlei wissenschaftliche Gutachten zu rechtlichen Fragen erstellt."
+    }
+  },
+  "slogan": {
+    "l1": {
+      "tr": "Bilgiyle temsil,",
+      "en": "Informed representation,",
+      "de": "Vertretung mit Wissen,"
+    },
+    "l2": {
+      "tr": "Ölçüyle takip",
+      "en": "Measured follow-through",
+      "de": "Begleitung mit Augenmaß"
+    }
+  },
+  "contact": {
+    "whatsapp": "905324018465",
+    "phone": "+905324018465",
+    "phoneDisplay": "+90 532 401 84 65",
+    "instagram": "https://www.instagram.com/bozkurt_hukuk_danismanlik/",
+    "maps": "https://www.google.com/maps/dir/?api=1&destination=Dosima+Plaza+Mehmet+Akif+Ersoy+325.+Sokak+No%3A3+Yenimahalle+Ankara",
+    "address": "Mehmet Akif Ersoy Mah., 325. Sok. Dosima Plaza No:3/143, 06170 Yenimahalle / Ankara",
+    "hours": {
+      "tr": "Hafta içi 09:00 – 17:00",
+      "en": "Weekdays 09:00 – 17:00",
+      "de": "Werktags 09:00 – 17:00"
+    }
+  },
+  "randevu": {
+    "whatsapp": "",
+    "note": {
+      "tr": "Talebiniz WhatsApp üzerinden iletilir.",
+      "en": "Your request is sent via WhatsApp.",
+      "de": "Ihre Anfrage wird über WhatsApp gesendet."
+    }
+  },
+  "about": {
+    "p": {
+      "tr": [
+        "Kurucumuz",
+        "Av. Arb. Duygu BOZKURT, MSc.",
+        "1977, Zonguldak doğumludur.\n1987-1994 yılları arasında öğrenim gördüğü TED Zonguldak Koleji Vakfı Özel Lisesini bitirmesinin ardından Eskişehir Anadolu Üniversitesi, Hukuk Fakültesinden 2000 yılında mezun olmuştur. 1999 yılından itibaren hukuk bürolarında çalışmaya başlayan Duygu BOZKURT, 2001 yılından itibaren Türkiye Barolar Birliğine 54181 Sicil No ile Ankara Barosuna ise 19708 Sicil No ile kayıtlı avukattır.\n2002 yılında BOTAŞ-Bakü-Tiflis-Ceyhan Ham Petrol Boru Hattı Proje Direktörlüğünde Avukat olarak profesyonel çalışma hayatına başlamış; 2025 yılına kadar T.C. Enerji ve Tabii Kaynaklar Bakanlığı’na bağlı BOTAŞ Genel Müdürlüğünde Kadrolu Avukat, Müşavir Avukat, Kamulaştırma Dava Takip Müdürü ünvanları ile çalışarak; ulusal ve uluslararası pek çok petrol ve doğal gaz boru hattı, enerji ve inşaat projesinde görev alarak toplamda bu Kuruma 21 yıl hizmet vermiştir. \n2007-2009 yılları arasında BOZKURT HUKUK & DANIŞMANLIK BÜROSUNU ve BOZKURT ENERJİ Ltd. Şti.’yi kurarak Enerji Piyasası Düzenleme Kurumu (EPDK) lisansına tabi pek çok yenilenebilir enerji projesinde kamulaştırma ve arazi edinimi süreçlerinde yer almıştır.\nAnkara Üniversitesi, Gayrimenkul Geliştirme ve Yönetimi bölümünde yüksek lisansını tamamlayan Duygu BOZKURT, Atılım Üniversitesi, Sosyal Bilimler Enstitüsü Özel Hukuk Ana Bilim Dalı’nda başarıyla savunduğu “Sözleşmenin Devri” konulu doktora tez aşamsındadır.\nAvukatlığın yanı sıra 2023 yılından itibaren Ankara Arabuluculuk siciline kayıtlı 20265 Sicil No’lu Arabulucu ve Ankara Bölge Bilirkişi Kuruluna kayıtlı 50876 Sicil No’lu Bilirkişidir."
+      ],
+      "en": [
+        "Bozkurt Legal Consultancy & Mediation was founded in February 2025 in Yenimahalle, Ankara, by attorney and mediator Duygu Bozkurt, a member of the Ankara Bar Association since 2001. More than twenty years of in-house experience at the BOTAŞ General Directorate in public law, contracts, expropriation and energy is combined with her work as an attorney, mediator and expert witness.",
+        "The office provides legal counsel, litigation support and mediation to individuals and companies. This experience, supported by training and certificates in mediation and expert witness work, is reflected in every matter through personal attention, confidentiality and clear communication."
+      ],
+      "de": [
+        "Bozkurt Rechtsberatung & Mediation wurde im Februar 2025 in Yenimahalle, Ankara, von Rechtsanwältin und Mediatorin Duygu Bozkurt gegründet, die seit 2001 Mitglied der Rechtsanwaltskammer Ankara ist. Über zwanzig Jahre Erfahrung bei der BOTAŞ-Generaldirektion in öffentlichem Recht, Vertragsrecht, Enteignung und Energie verbinden sich mit ihrer Tätigkeit als Anwältin, Mediatorin und Sachverständige.",
+        "Die Kanzlei bietet Privatpersonen und Unternehmen Rechtsberatung, Prozessvertretung und Mediation. Diese durch Aus- und Fortbildungen sowie Zertifikate in Mediation und Sachverständigentätigkeit gestützte Erfahrung zeigt sich in jedem Mandat durch persönliche Betreuung, Vertraulichkeit und klare Kommunikation."
+      ]
+    }
+  },
+  "office": [
+    {
+      "src": "/assets/buro-1.jpg",
+      "alt": {
+        "tr": "Çalışma odası",
+        "en": "Office room",
+        "de": "Büro"
+      }
+    },
+    {
+      "src": "/assets/buro-2.jpg",
+      "alt": {
+        "tr": "Büro girişi",
+        "en": "Office entrance",
+        "de": "Eingangsbereich"
+      }
+    },
+    {
+      "src": "/assets/buro-3.jpg",
+      "alt": {
+        "tr": "Büro tabelası",
+        "en": "Office sign",
+        "de": "Kanzleischild"
+      }
+    },
+    {
+      "src": "/assets/buro-5.jpg",
+      "alt": {
+        "tr": "Büro kapısı",
+        "en": "Office door",
+        "de": "Kanzleitür"
+      }
+    },
+    {
+      "src": "/assets/buro-4.jpg",
+      "alt": {
+        "tr": "Dosima Plaza",
+        "en": "Dosima Plaza",
+        "de": "Dosima Plaza"
+      }
+    },
+    {
+      "src": "",
+      "alt": {
+        "tr": "",
+        "en": "",
+        "de": ""
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "p-4da6qe",
+      "icon": "scale",
+      "t": {
+        "tr": "AVUKATLIK",
+        "en": "",
+        "de": ""
+      },
+      "d": {
+        "tr": "1136 sayılı Avukatlık Kanunu çerçevesinde, tüm dava ve icra süreçlerinin son aşamasına kadar takibinin yapılmasında ve diğer tüm hukuksal başvuru ve süreç yönetimlerinin gerçekleştirilmesinde Avukatlık hizmeti verilmektedir.\n",
+        "en": "",
+        "de": ""
+      },
+      "certificates": []
+    },
+    {
+      "id": "p-6hckkf",
+      "icon": "scale",
+      "t": {
+        "tr": "DANIŞMANLIK",
+        "en": "",
+        "de": ""
+      },
+      "d": {
+        "tr": "Özellikle ulusal ve uluslararası şirketlere süreli veya süresiz hukuki danışmanlık hizmeti verilmektedir.\n",
+        "en": "",
+        "de": ""
+      },
+      "certificates": []
+    },
+    {
+      "id": "p-5dql6g",
+      "icon": "scale",
+      "t": {
+        "tr": "ARABULUCULUK",
+        "en": "",
+        "de": ""
+      },
+      "d": {
+        "tr": "6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu kapsamında aşağıda belirtilen alanlarda gerek ihtiyari gerekse dava şartı arabuluculuk hizmeti verilmektedir.\n1-Ticaret Hukukunda Uzman Arabulucu (Sigorta, inşaat ve enerji hukukunda alt uzman)\n2-Tüketici Hukukunda Uzman Arabulucu\n3-İş Hukukunda Uzman Arabulucu\n4-Fikri ve Sınai Haklar Hukukunda Uzman Arabulucu\n5-Sağlık Hukukunda Uzman Arabulucu\n6-Kira Hukukunda Uzman Arabulucu\n7-Kat mülkiyeti, komşu hakkı ve taşınmazlarda ortaklığın giderilmesi uyuşmazlıkları\n7-Diğer özel hukuk uyuşmazlıklarında ihtiyari arabuluculuk\n\n",
+        "en": "",
+        "de": ""
+      },
+      "certificates": []
+    },
+    {
+      "id": "p-cfk2ea",
+      "icon": "scale",
+      "t": {
+        "tr": "BİLİRKİŞİLİK",
+        "en": "",
+        "de": ""
+      },
+      "d": {
+        "tr": "6754 sayılı Bilirkişilik Kanunu çerçevesinde Ankara Bölge Bilirkişi Kuruluna kayıtla aşağıda belirtilen alanlarda bilirkişilik hizmeti verilmektedir:\n1-Kamulaştırma\n2-Kamu Taşınmazları Değerleme\n3-Arazi ve Varlık Değerleme\n4-Gayrimenkul Proje Geliştirme ve Proje Değerleme \n",
+        "en": "",
+        "de": ""
+      },
+      "certificates": []
+    },
+    {
+      "id": "p-96x3nh",
+      "icon": "scale",
+      "t": {
+        "tr": "AKADEMİK",
+        "en": "",
+        "de": ""
+      },
+      "d": {
+        "tr": "Doktora ve yüksek lisans çalışmaları kapsamında Türk Borçlar Kanunu, Türk Medeni Kanunu ve Gayrimenkul değerleme esasları konularında bilimsel görüş hazırlama hizmetleri verilmektedir. \n",
+        "en": "",
+        "de": ""
+      },
+      "certificates": []
+    }
+  ],
+  "services": [
+    {
+      "id": "s-mul1a7",
+      "icon": "doc",
+      "t": {
+        "tr": "ANAYASA HUKUKU",
+        "en": "",
+        "de": ""
+      },
+      "d": {
+        "tr": "Temel hak ve özgürlüklerin kamu gücü tarafından ihlal edildiği iddiasıyla Anayasa Mahkemesine bireysel başvuru dilekçesinin hazırlanması, başvurunun kabul edilebilirlik ve esas inceleme aşamalarında takibi ile ihlal kararının ardından yeniden yargılama ve tazminat süreçlerinin yürütülmesi.\n",
+        "en": "",
+        "de": ""
+      },
+      "items": []
+    },
+    {
+      "id": "s-c3xl7b",
+      "icon": "doc",
+      "t": {
+        "tr": "İNSAN HAKLARI HUKUKU",
+        "en": "",
+        "de": ""
+      },
+      "d": {
+        "tr": "AİHS (Avrupa İnsan Hakları Sözleşmesi) ve ek protokollerle güvence altına alınan hakların ihlali iddiasıyla, iç hukuk yollarının tüketilmesinin ardından Avrupa İnsan Hakları Mahkemesine (AİHM) başvurunun hazırlanması, Hükümet görüşlerine cevap verilmesi ve sürecin karar aşamasına kadar takibi.\n",
+        "en": "",
+        "de": ""
+      },
+      "items": []
+    },
+    {
+      "id": "s-49kh4w",
+      "icon": "doc",
+      "t": {
+        "tr": "ÇEVRE HUKUKU",
+        "en": "",
+        "de": ""
+      },
+      "d": {
+        "tr": "ÇED (Çevresel Etki Değerlendirmesi Raporu), SED (Sosyal Etki Değerlendirmesi Raporu) süreçlerine ilişkin idari başvuruların yapılması; ÇED kararlarına karşı açılan iptal davalarının takibi.\n",
+        "en": "",
+        "de": ""
+      },
+      "items": []
+    },
+    {
+      "id": "s-ldzj30",
+      "icon": "doc",
+      "t": {
+        "tr": "KAMULAŞTIRMA HUKUKU",
+        "en": "",
+        "de": ""
+      },
+      "d": {
+        "tr": "1.Kamulaştırma bedel tespiti ve tescil & Acele kamulaştırma dava süreçleri son   aşamasına kadar takip ve sonuçlandırılması.\n2.Kamu yararı kararı, Acele kamulaştırma Cumhurbaşkanı kararı temini süreçlerinin takip ve sonuçlandırılması.\n3.Saha avukatlarının ve saha teknik ekibinin yönetimi, kontrol ve denetiminin yapılması.\n4.Arazi edinimi/uzlaşma/kiralama süreçlerinin takip ve sonuçlandırılması.\n5.Tapu ve nüfus kayıtlarının düzeltilmesi işlemlerinin tamamlanması.\n6.Tapu tescil, miras hukuku ve veraset işlemlerinin sonuçlandırılması.\n7.Duruşma ve keşiflere iştirak edilmesi.\n8.Bilirkişi raporlarının denetimi, değerlendirilmesi, raporlara itiraz edilmesi işlemlerinin süresinde tamamlanması.\n",
+        "en": "",
+        "de": ""
+      },
+      "items": []
+    },
+    {
+      "id": "s-oadu2b",
+      "icon": "doc",
+      "t": {
+        "tr": "MADEN HUKUKU",
+        "en": "",
+        "de": ""
+      },
+      "d": {
+        "tr": "MAPEG/ENERJİ BAKANLIĞI Nezdindeki tüm arama ve işletme izin/ruhsat, dava ve şikâyet süreçlerinin yürütülmesi.\n",
+        "en": "",
+        "de": ""
+      },
+      "items": []
+    },
+    {
+      "id": "s-otzkwl",
+      "icon": "doc",
+      "t": {
+        "tr": "İNŞAAT HUKUKU",
+        "en": "",
+        "de": ""
+      },
+      "d": {
+        "tr": "Eser (inşaat) sözleşmeleri ve Arsa payı karşılığı inşaat sözleşmelerinin hazırlanması ve incelenmesi; ulusal ve uluslararası inşaat projelerinde sözleşme yönetimi; hakediş, süre uzatımı, gecikme, ayıplı ifa ve fesihten doğan uyuşmazlıkların dava ve tahkim yoluyla takibi.\n",
+        "en": "",
+        "de": ""
+      },
+      "items": []
+    },
+    {
+      "id": "s-qu3pjt",
+      "icon": "doc",
+      "t": {
+        "tr": "TİCARET HUKUKU",
+        "en": "",
+        "de": ""
+      },
+      "d": {
+        "tr": "Şirketlerin kuruluşu, genel kurul süreçleri ve pay devirlerine ilişkin hukuki danışmanlık, ticari sözleşmelerin hazırlanması ve incelenmesi, şirket ortaklıklarından, ticari sözleşmelerden ve ticari alacaklardan kaynaklanan uyuşmazlıklara ilişkin arabuluculuk ve dava süreçlerinin takibi.\n",
+        "en": "",
+        "de": ""
+      },
+      "items": []
+    },
+    {
+      "id": "s-v9hj8k",
+      "icon": "doc",
+      "t": {
+        "tr": "CEZA HUKUKU",
+        "en": "",
+        "de": ""
+      },
+      "d": {
+        "tr": " Soruşturma ve kovuşturma aşamalarında şüpheli ve sanıkların müdafi, mağdur, müşteki ve katılanların vekil sıfatıyla temsil edilmesi. Suç duyurusu ve şikâyet dilekçelerinin hazırlanması, ceza davalarının, uzlaşma süreçlerinin ve kanun yolu başvurularının takibi.\n",
+        "en": "",
+        "de": ""
+      },
+      "items": []
+    },
+    {
+      "id": "s-1ag56z",
+      "icon": "doc",
+      "t": {
+        "tr": "İMAR HUKUKU",
+        "en": "",
+        "de": ""
+      },
+      "d": {
+        "tr": " İmar planları ve plan değişikliklerine karşı iptal davaları; 3194 sayılı İmar Kanunu’nun 18. maddesi uyarınca yapılan arazi ve arsa düzenlemesi (parselasyon) işlemleri ile yapı ruhsatı, yapı kullanma izni, mühürleme ve yıkım kararlarına ilişkin idari başvuru ve dava süreçlerinin takibi.\n",
+        "en": "",
+        "de": ""
+      },
+      "items": []
+    },
+    {
+      "id": "s-p62zvb",
+      "icon": "doc",
+      "t": {
+        "tr": "İHALE HUKUKU",
+        "en": "",
+        "de": ""
+      },
+      "d": {
+        "tr": " 4734 sayılı Kamu İhale Kanunu ve 4735 sayılı Kamu İhale Sözleşmeleri Kanunu kapsamında ihale süreçlerine ilişkin danışmanlık; idareye şikâyet ve Kamu İhale Kurumuna itirazen şikâyet başvurularının hazırlanması; ihale ve yasaklama kararlarına karşı iptal davalarının takibi.\n",
+        "en": "",
+        "de": ""
+      },
+      "items": []
+    },
+    {
+      "id": "s-5sih4x",
+      "icon": "doc",
+      "t": {
+        "tr": "TAHKİM",
+        "en": "",
+        "de": ""
+      },
+      "d": {
+        "tr": "Yurt içi ve yurt dışı tahkim süreçlerinde tarafların vekil olarak temsil edilmesi; tahkim şartı ve tahkim sözleşmelerinin hazırlanması, hakem kararlarına karşı iptal davaları ile yabancı hakem kararlarının tanınması ve tenfizi süreçlerinin takibi.",
+        "en": "",
+        "de": ""
+      },
+      "items": []
+    },
+    {
+      "id": "s-lthpyn",
+      "icon": "doc",
+      "t": {
+        "tr": "AİLE HUKUKU",
+        "en": "",
+        "de": ""
+      },
+      "d": {
+        "tr": "Anlaşmalı ve çekişmeli boşanma davalarının takibi, anlaşmalı boşanma protokollerinin hazırlanması, velayet, çocukla kişisel ilişki kurulması, nafaka, tazminat ve mal rejiminin tasfiyesine ilişkin uyuşmazlıkların takibi.\n",
+        "en": "",
+        "de": ""
+      },
+      "items": []
+    },
+    {
+      "id": "s-6hsyjz",
+      "icon": "doc",
+      "t": {
+        "tr": "İŞ HUKUKU",
+        "en": "",
+        "de": ""
+      },
+      "d": {
+        "tr": " İş sözleşmelerinin hazırlanması ve incelenmesi, iş ilişkisinin kurulması, yürütülmesi ve sona ermesine ilişkin hukuki danışmanlık. İşe iade, kıdem ve ihbar tazminatı, ücret, fazla çalışma ve diğer işçilik alacaklarına ilişkin arabuluculuk ve dava süreçlerinin takibi.\n",
+        "en": "",
+        "de": ""
+      },
+      "items": []
+    },
+    {
+      "id": "s-94pzta",
+      "icon": "doc",
+      "t": {
+        "tr": "MEDENİ HUKUK",
+        "en": "",
+        "de": ""
+      },
+      "d": {
+        "tr": "Kişilik haklarının korunması, ad ve soyadı değişikliği, vesayet ve kayyımlık konularında hukuki danışmanlık ve dava takibi. Mirasın paylaşımı, vasiyetname, tenkis ve mirasın reddi ile mülkiyet, tapu iptali ve tescil, elatmanın önlenmesi ve ortaklığın giderilmesine ilişkin başvuru ve dava süreçlerinin yürütülmesi.\n",
+        "en": "",
+        "de": ""
+      },
+      "items": []
+    },
+    {
+      "id": "s-1wi5k7",
+      "icon": "doc",
+      "t": {
+        "tr": "FİKRÎ VE SINAİ MÜLKİYET HUKUKU",
+        "en": "",
+        "de": ""
+      },
+      "d": {
+        "tr": "Marka, patent, faydalı model, tasarım ve telif haklarının korunmasına ilişkin hukuki danışmanlık. Türk Patent ve Marka Kurumu nezdinde tescil başvuruları ve itiraz süreçlerinin takibi, lisans ve devir sözleşmelerinin hazırlanması ve incelenmesi. Fikrî ve sınai mülkiyet haklarına tecavüz ile haksız rekabetten doğan uyuşmazlıklarda ihtiyati tedbir taleplerinin hazırlanması ve davaların takibi.\n",
+        "en": "",
+        "de": ""
+      },
+      "items": []
+    },
+    {
+      "id": "s-3uky3u",
+      "icon": "doc",
+      "t": {
+        "tr": "İCRA VE İFLAS HUKUKU",
+        "en": "",
+        "de": ""
+      },
+      "d": {
+        "tr": "Alacakların tahsili amacıyla ilamlı ve ilamsız icra takiplerinin yürütülmesi, haciz ve satış işlemlerinin takibi. Borca ve imzaya itiraz, itirazın iptali ve kaldırılması, menfi tespit ve istirdat davaları ile icra işlemlerine karşı şikâyet süreçlerinin takibi. İflas ve konkordato süreçlerinde hukuki danışmanlık ve temsil.\n",
+        "en": "",
+        "de": ""
+      },
+      "items": []
+    }
+  ],
+  "team": [
+    {
+      "id": "duygu-bozkurt",
+      "name": "Av. Arb. Duygu Bozkurt",
+      "photo": "/media/u/mxewpcg2-9ef702f87b5c6b79.jpg",
+      "role": {
+        "tr": "Kurucu Avukat · Arabulucu · Bilirkişi",
+        "en": "Founding Attorney · Mediator · Expert Witness",
+        "de": "Gründungsanwältin · Mediatorin · Sachverständige"
+      },
+      "bio": {
+        "tr": "2001'den bu yana Ankara Barosu'na kayıtlı avukat. Yirmi yılı aşkın süre BOTAŞ Genel Müdürlüğü'nde görev yaptıktan sonra Şubat 2025'te Bozkurt Hukuk Danışmanlık & Arabuluculuk'u kurdu. Avukatlık, arabuluculuk ve bilirkişilik alanlarında çalışmaktadır.",
+        "en": "Member of the Ankara Bar Association since 2001. After more than twenty years at the BOTAŞ General Directorate, she founded Bozkurt Legal Consultancy & Mediation in February 2025. She works as an attorney, mediator and expert witness.",
+        "de": "Seit 2001 Mitglied der Rechtsanwaltskammer Ankara. Nach über zwanzig Jahren bei der BOTAŞ-Generaldirektion gründete sie im Februar 2025 die Kanzlei Bozkurt Rechtsberatung & Mediation. Sie ist als Anwältin, Mediatorin und Sachverständige tätig."
+      }
+    }
+  ],
+  "publications": [
+    {
+      "id": "y-z4jp9l",
+      "date": "2026-12-08",
+      "cat": {
+        "tr": "",
+        "en": "",
+        "de": ""
+      },
+      "img": "",
+      "gallery": true,
+      "t": {
+        "tr": "1-\tAVRUPA HUKUKU, AVRUPA İNSAN HAKLARI MAHKEMESİ, BAKÜ TİFLİS CEYHAN HAM PETROL BORU HATTI PROJESİ PRATİĞİ EKSENİNDE TÜRK KAMULAŞTIRMA KANUNUNUN ANALİZİ",
+        "en": "",
+        "de": ""
+      },
+      "x": {
+        "tr": "",
+        "en": "",
+        "de": ""
+      },
+      "b": {
+        "tr": [],
+        "en": [],
+        "de": []
+      }
+    },
+    {
+      "id": "y-6xnjf1",
+      "date": "2026-12-08",
+      "cat": {
+        "tr": "",
+        "en": "",
+        "de": ""
+      },
+      "img": "",
+      "gallery": true,
+      "t": {
+        "tr": "İNGİLİZ SÖZLEŞMELER HUKUKU BAĞLAMINDA SÖZLEŞMENİN DEVRİ",
+        "en": "",
+        "de": ""
+      },
+      "x": {
+        "tr": "",
+        "en": "",
+        "de": ""
+      },
+      "b": {
+        "tr": [],
+        "en": [],
+        "de": []
+      }
+    },
+    {
+      "id": "y-jua52v",
+      "date": "2026-12-08",
+      "cat": {
+        "tr": "",
+        "en": "",
+        "de": ""
+      },
+      "img": "",
+      "gallery": true,
+      "t": {
+        "tr": "SÖZLEŞMENİN DEVRİ",
+        "en": "",
+        "de": ""
+      },
+      "x": {
+        "tr": "",
+        "en": "",
+        "de": ""
+      },
+      "b": {
+        "tr": [],
+        "en": [],
+        "de": []
+      }
+    }
+  ]
+}
