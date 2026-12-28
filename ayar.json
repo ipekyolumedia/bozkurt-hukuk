@@ -1,7 +1,7 @@
 {
-  "origin": "https://ipekyolumedia.github.io",
-  "base": "/bozkurt-hukuk/",
-  "aramayaKapali": true,
+  "origin": "https://avbozkurthukuk.com",
+  "base": "/",
+  "aramayaKapali": false,
   "repo": "ipekyolumedia/bozkurt-hukuk",
   "branch": "main"
 }

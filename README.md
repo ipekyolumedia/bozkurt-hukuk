@@ -1,6 +1,6 @@
 # Bozkurt Hukuk Danışmanlık & Arabuluculuk web sitesi
 
-Sunucusuz, bağımlılıksız statik site. Yayın: https://ipekyolumedia.github.io/bozkurt-hukuk/
+Sunucusuz, bağımlılıksız statik site. Yayın: https://avbozkurthukuk.com/
 
 - `icerik/site.json`: sitedeki tüm içerik (yönetici paneli bu dosyayı günceller)
 - `public/`: görseller ve yazı tipleri; panelden yüklenenler `public/media/u/`
