@@ -25,7 +25,7 @@
       "de": "Vertretung mit Wissen,"
     },
     "l2": {
-      "tr": "Ölçüyle takip",
+      "tr": "Ölçülü takip",
       "en": "Measured follow-through",
       "de": "Begleitung mit Augenmaß"
     }
@@ -75,7 +75,7 @@
   },
   "office": [
     {
-      "src": "/assets/buro-1.jpg",
+      "src": "/media/u/my9848dh-ef0accec744b554e.jpg",
       "alt": {
         "tr": "Çalışma odası",
         "en": "Office room",
@@ -88,6 +88,14 @@
         "tr": "Büro girişi",
         "en": "Office entrance",
         "de": "Eingangsbereich"
+      }
+    },
+    {
+      "src": "/media/u/my97vwdj-d4fff571e5bd0dbe.jpg",
+      "alt": {
+        "tr": "Toplantı Odası",
+        "en": "",
+        "de": ""
       }
     },
     {
@@ -112,14 +120,6 @@
         "tr": "Dosima Plaza",
         "en": "Dosima Plaza",
         "de": "Dosima Plaza"
-      }
-    },
-    {
-      "src": "",
-      "alt": {
-        "tr": "",
-        "en": "",
-        "de": ""
       }
     }
   ],
@@ -186,7 +186,7 @@
       },
       "certificates": [
         {
-          "src": "/media/u/my91i2bp-6361e19a62273806.jpg",
+          "src": "",
           "t": {
             "tr": "ARABULUCULUK BELGESİ",
             "en": "",
@@ -194,7 +194,7 @@
           }
         },
         {
-          "src": "/media/u/my91iz3a-c2be802c48b6a5ee.jpg",
+          "src": "",
           "t": {
             "tr": "İŞ HUKUKUNDA UZMAN ARABULUCU SERTİFİKASI",
             "en": "",
@@ -202,7 +202,7 @@
           }
         },
         {
-          "src": "/media/u/my91jmsf-f96cfb769676399d.jpg",
+          "src": "",
           "t": {
             "tr": "İNŞAAT HUKUKUNDA UZMAN ARABULUCU SERTİFİKASI",
             "en": "",
