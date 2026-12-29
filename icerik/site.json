@@ -278,7 +278,7 @@
   "services": [
     {
       "id": "s-mul1a7",
-      "icon": "doc",
+      "icon": "book",
       "t": {
         "tr": "ANAYASA HUKUKU",
         "en": "CONSTITUTIONAL LAW",
@@ -306,7 +306,7 @@
     },
     {
       "id": "s-c3xl7b",
-      "icon": "doc",
+      "icon": "scale",
       "t": {
         "tr": "İNSAN HAKLARI HUKUKU",
         "en": "HUMAN RIGHTS LAW",
@@ -321,7 +321,7 @@
     },
     {
       "id": "s-49kh4w",
-      "icon": "doc",
+      "icon": "bolt",
       "t": {
         "tr": "ÇEVRE HUKUKU",
         "en": "ENVIRONMENTAL LAW",
@@ -336,7 +336,7 @@
     },
     {
       "id": "s-ldzj30",
-      "icon": "doc",
+      "icon": "land",
       "t": {
         "tr": "KAMULAŞTIRMA HUKUKU",
         "en": "EXPROPRIATION LAW",
@@ -351,7 +351,7 @@
     },
     {
       "id": "s-oadu2b",
-      "icon": "doc",
+      "icon": "bolt",
       "t": {
         "tr": "MADEN HUKUKU",
         "en": "MINING LAW",
@@ -366,7 +366,7 @@
     },
     {
       "id": "s-otzkwl",
-      "icon": "doc",
+      "icon": "land",
       "t": {
         "tr": "İNŞAAT HUKUKU",
         "en": "CONSTRUCTION LAW",
@@ -381,7 +381,7 @@
     },
     {
       "id": "s-qu3pjt",
-      "icon": "doc",
+      "icon": "brief",
       "t": {
         "tr": "TİCARET HUKUKU",
         "en": "COMMERCIAL LAW",
@@ -396,7 +396,7 @@
     },
     {
       "id": "s-v9hj8k",
-      "icon": "doc",
+      "icon": "pen",
       "t": {
         "tr": "CEZA HUKUKU",
         "en": "CRIMINAL LAW",
@@ -411,7 +411,7 @@
     },
     {
       "id": "s-1ag56z",
-      "icon": "doc",
+      "icon": "land",
       "t": {
         "tr": "İMAR HUKUKU",
         "en": "ZONING LAW",
@@ -456,7 +456,7 @@
     },
     {
       "id": "s-lthpyn",
-      "icon": "doc",
+      "icon": "family",
       "t": {
         "tr": "AİLE HUKUKU",
         "en": "FAMILY LAW",
@@ -471,7 +471,7 @@
     },
     {
       "id": "s-6hsyjz",
-      "icon": "doc",
+      "icon": "scale",
       "t": {
         "tr": "İŞ HUKUKU",
         "en": "LABOUR LAW",
@@ -486,7 +486,7 @@
     },
     {
       "id": "s-94pzta",
-      "icon": "doc",
+      "icon": "book",
       "t": {
         "tr": "MEDENİ HUKUK",
         "en": "CIVIL LAW",
@@ -501,7 +501,7 @@
     },
     {
       "id": "s-1wi5k7",
-      "icon": "doc",
+      "icon": "brief",
       "t": {
         "tr": "FİKRÎ VE SINAİ MÜLKİYET HUKUKU",
         "en": "INTELLECTUAL AND INDUSTRIAL PROPERTY LAW",
@@ -516,7 +516,7 @@
     },
     {
       "id": "s-3uky3u",
-      "icon": "doc",
+      "icon": "scale",
       "t": {
         "tr": "İCRA VE İFLAS HUKUKU",
         "en": "ENFORCEMENT AND BANKRUPTCY LAW",
@@ -614,6 +614,32 @@
         "tr": "SÖZLEŞMENİN DEVRİ",
         "en": "TRANSFER OF CONTRACT",
         "de": "VERTRAGSÜBERNAHME"
+      },
+      "x": {
+        "tr": "",
+        "en": "",
+        "de": ""
+      },
+      "b": {
+        "tr": [],
+        "en": [],
+        "de": []
+      }
+    },
+    {
+      "id": "y-p53zsm",
+      "date": "2026-12-29",
+      "cat": {
+        "tr": "",
+        "en": "",
+        "de": ""
+      },
+      "img": "",
+      "gallery": true,
+      "t": {
+        "tr": "",
+        "en": "",
+        "de": ""
       },
       "x": {
         "tr": "",
