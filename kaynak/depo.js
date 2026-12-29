@@ -57,3 +57,11 @@ export async function kaydet(token, site, baseSha, images) {
   await call(token, `/git/refs/heads/${BRANCH}`, { method: 'PATCH', body: { sha: c.sha, force: false } });
   return file.sha;
 }
+
+// Şifreyle kilitli ortak giriş dosyasını yazar (kasa.js). Anahtarın açık hali buraya hiç gelmez.
+const GIRIS = 'public/yonetim/giris.json';
+export async function girisYaz(token, kasa) {
+  let sha;
+  try { sha = (await call(token, `/contents/${GIRIS}?ref=${BRANCH}`)).sha; } catch (e) { if (e.status !== 404) throw e; }
+  await call(token, `/contents/${GIRIS}`, { method: 'PUT', body: { message: 'Panel giriş bilgileri güncellendi', branch: BRANCH, sha, content: btoa(JSON.stringify(kasa) + '\n'), author: { name: 'Site yönetimi', email: 'ipekyolumedia@users.noreply.github.com' } } });
+}

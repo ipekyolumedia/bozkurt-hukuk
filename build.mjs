@@ -73,7 +73,7 @@ ${font('cinzel-latin-wght-normal.woff2')}${font('cormorant-garamond-latin-wght-i
 <script type="module" src="${BASE}assets/site.js?v=${V}"></script>`,
 }));
 out('yonetim/index.html', page({
-  title: 'Yönetici Paneli | Bozkurt Hukuk', css: 'yonetim.css', robots: 'noindex, nofollow', connect: 'https://api.github.com',
+  title: 'Yönetici Paneli | Bozkurt Hukuk', css: 'yonetim.css', robots: 'noindex, nofollow', connect: "'self' https://api.github.com",
   body: `<div class="ad">${rd('yonetim-govde.html').replaceAll('{{base}}', BASE)}</div>
 <script type="module" src="${BASE}assets/yonetim.js?v=${V}"></script>`,
 }));

@@ -10,6 +10,6 @@ Sunucusuz, bağımlılıksız statik site. Yayın: https://avbozkurthukuk.com/
 
 Özel alan adına geçerken `ayar.json` içinde `origin` yeni adres, `base` `/`, `aramayaKapali` `false` yapılır.
 
-Yönetici paneli `/yonetim/` adresindedir. Erişim anahtarı depoda veya kodda bulunmaz; yöneticinin kendi cihazında şifreyle kilitli durur.
+Yönetici paneli `/yonetim/` adresindedir. Erişim anahtarının açık hali depoda veya kodda bulunmaz. Yönetici ortak girişi açarsa anahtar, şifresiyle kilitli olarak `public/yonetim/giris.json` dosyasında durur ve her cihazdan kullanıcı adı ve şifreyle girilir. Eski kilitli sürümler git geçmişinde kalır: şifre açığa çıkarsa anahtar GitHub'da silinip yenilenmelidir.
 
 Tasarım: [İpekyolu Media](https://www.ipekyolumedia.com)

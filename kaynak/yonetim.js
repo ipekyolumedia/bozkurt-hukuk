@@ -1,7 +1,7 @@
 // Yönetici paneli. Sunucu yoktur: içerik doğrudan GitHub deposuna kaydedilir (depo.js),
-// erişim anahtarı bu cihazda şifreyle kilitli durur (kasa.js).
-import { oku, yazmaIzni, kaydet } from './depo.js';
-import { hesap, kilitle, ac, sil } from './kasa.js';
+// erişim anahtarı şifreyle kilitli durur (kasa.js).
+import { oku, yazmaIzni, kaydet, girisYaz } from './depo.js';
+import { hesap, kilitle, sakla, ac, sil, ortakYukle, ortakVar, ortakYap } from './kasa.js';
 {
 const BASE=new URL('..',import.meta.url).pathname;
 const $=id=>document.getElementById(id);
@@ -16,7 +16,8 @@ addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='
 
 /* ---------- auth ---------- */
 const NAME=/^[A-Za-z0-9._@-]{3,40}$/;
-function boot(){
+async function boot(){
+  try{await ortakYukle(BASE+'yonetim/giris.json')}catch(e){if(!hesap()){show('aLogin');$('lgMsg').textContent='Bağlantı kurulamadı. Sayfayı yenileyip tekrar deneyin.';return}}
   const a=hesap();
   if(a){show('aLogin');$('lgUser').focus()}else{show('aChange');$('chUser').focus()}
 }
@@ -25,21 +26,32 @@ async function sina(t){
   if(!/^github_pat_[A-Za-z0-9_]{20,}$/.test(t))throw new Error('Anahtar “github_pat_” ile başlamalı. Yalnızca bu siteye yetkili (fine-grained) anahtar kullanın.');
   await yazmaIzni(t);
 }
+// Ortak giriş açıksa (veya şimdi açılıyorsa) önce siteye, sonra bu cihaza yazar.
+async function girisKaydet(name,pass,t,ortakAc){
+  const a=await kilitle(name,pass,t);
+  if(ortakAc||ortakVar()){await girisYaz(t,a);ortakYap(a)}
+  sakla(a);
+}
+const ORTAK_SORU='Panele her cihazdan yalnızca kullanıcı adı ve şifreyle girilsin mi?\n\nErişim anahtarı, şifrenizle kilitlenmiş olarak sitenin herkese açık dosyalarına eklenir. Bu yüzden şifreniz uzun ve tahmin edilemez olmalı. Şifreniz kısa veya kolaysa şimdi İptal deyin, “Hesap & Güvenlik” bölümünden değiştirip yeniden girin.';
+async function ortakSor(name,pass){
+  if(ortakVar()||!site||!confirm(ORTAK_SORU))return;
+  try{await girisKaydet(name,pass,token,true);renderSec();toast('Tamam. 1–2 dakika sonra her cihazdan şifreyle girilebilir.')}catch(e){toast(e.message,true)}
+}
 $('loginForm').addEventListener('submit',async e=>{e.preventDefault();const b=$('lgBtn'),m=$('lgMsg');b.disabled=true;m.textContent='';
   try{
-    const a=hesap();if(!a){boot();return}
-    let t='';try{t=await ac($('lgPass').value)}catch(x){}
-    if(!t||$('lgUser').value.trim()!==a.name)throw new Error('Kullanıcı adı veya şifre hatalı.');
-    token=t;me={username:a.name};$('lgPass').value='';await loadApp();
+    if(!hesap()){await boot();return}
+    const u=$('lgUser').value.trim(),p=$('lgPass').value;let t='';try{t=await ac(u,p)}catch(x){}
+    if(!t)throw new Error('Kullanıcı adı veya şifre hatalı.');
+    token=t;me={username:u};$('lgPass').value='';await loadApp();await ortakSor(u,p);
   }catch(err){m.textContent=err.message}finally{b.disabled=false}});
-$('lgReset').addEventListener('click',()=>{if(!confirm('Bu cihazdaki giriş bilgileri silinsin mi? Yeniden girmek için erişim anahtarı gerekir. Site içeriği etkilenmez.'))return;sil();boot()});
+$('lgReset').addEventListener('click',()=>{if(!confirm('Yeni şifre belirlemek için erişim anahtarı gerekir. Devam edilsin mi? Site içeriği etkilenmez.'))return;if(!ortakVar())sil();show('aChange');$('chUser').focus()});
 $('chForm').addEventListener('submit',async e=>{e.preventDefault();const m=$('chMsg'),b=$('chBtn');m.textContent='';
   const u=$('chUser').value.trim(),p=$('chNew').value,k=$('chKey').value.trim();
   if(!NAME.test(u)){m.textContent='Kullanıcı adı 3–40 karakter olmalı (harf, rakam, . _ @ -).';return}
   if(p.length<10){m.textContent='Şifre en az 10 karakter olmalı.';return}
   if(p!==$('chNew2').value){m.textContent='Şifreler eşleşmiyor.';return}
   b.disabled=true;
-  try{await sina(k);await kilitle(u,p,k);token=k;me={username:u};['chNew','chNew2','chKey'].forEach(i=>$(i).value='');await loadApp()}
+  try{await sina(k);await girisKaydet(u,p,k);token=k;me={username:u};['chNew','chNew2','chKey'].forEach(i=>$(i).value='');await loadApp();await ortakSor(u,p)}
   catch(err){m.textContent=err.message}finally{b.disabled=false}});
 $('logout').addEventListener('click',()=>{if(dirty&&!confirm('Kaydedilmemiş değişiklikler var. Yine de çıkılsın mı?'))return;setDirty(false);token='';location.reload()});
 
@@ -172,7 +184,7 @@ const SECTIONS=[
    ['Bağlantılar',[{t:'text',p:'contact.whatsapp',l:'WhatsApp numarası',h:'Ülke koduyla, boşluksuz: 905321234567'},{t:'url',p:'contact.instagram',l:'Instagram linki',ph:'https://www.instagram.com/...'},{t:'url',p:'contact.maps',l:'Konum (Google Haritalar) linki',ph:'https://www.google.com/maps/...'}]],
    ['İletişim Bilgileri',[{t:'text',p:'contact.phone',l:'Telefon (arama linki)',h:'Örn. +905321234567'},{t:'text',p:'contact.phoneDisplay',l:'Telefon (alt bilgide görünen)',h:'Örn. +90 532 123 45 67'},{t:'text',p:'contact.address',l:'Adres'},{t:'i18n',p:'contact.hours',l:'Çalışma saatleri'}]],
    ['Randevu',[{t:'text',p:'randevu.whatsapp',l:'Randevu taleplerinin gideceği WhatsApp numarası',h:'Boş bırakılırsa yukarıdaki WhatsApp numarası kullanılır.'},{t:'i18n',p:'randevu.note',l:'Form altındaki not'}]]]},
- {id:'hesap',t:'Hesap & Güvenlik',ic:'<rect x="5" y="10" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.6"/>',d:'Kullanıcı adı, şifre ve erişim anahtarı. Bu bilgiler yalnızca bu cihazda, kilitli olarak durur.'}
+ {id:'hesap',t:'Hesap & Güvenlik',ic:'<rect x="5" y="10" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.6"/>',d:'Kullanıcı adı, şifre ve erişim anahtarı. '}
 ];
 function renderNav(){const n=$('sideNav');n.innerHTML='';SECTIONS.forEach(s=>n.append(h('button',{type:'button',class:'nb'+(s.id===SEC?' on':''),onclick:()=>{if(!site&&s.id!=='hesap'){toast('Önce geçerli bir erişim anahtarı girin.',true);return}SEC=s.id;renderNav();renderSec();scrollTo(0,0)}},h('span',{html:`<svg viewBox="0 0 24 24">${s.ic}</svg>`,style:'display:contents'}),s.t)))}
 function renderSec(){
@@ -184,14 +196,14 @@ function renderSec(){
 }
 const inp=(type,ac,v)=>h('input',{class:'in',type,autocomplete:ac,value:v||''});
 const lbl=(t,i,s)=>h('label',{class:'fld'},h('span',{},t),i,s?h('small',{},s):null);
-async function eskiSifre(p){try{return await ac(p)}catch(e){throw new Error('Mevcut şifre hatalı.')}}
+async function eskiSifre(p){try{return await ac(me.username,p)}catch(e){throw new Error('Mevcut şifre hatalı.')}}
 function accountCard(){
   const u=inp('text','username',me&&me.username),c=inp('password','current-password'),n=inp('password','new-password'),n2=inp('password','new-password'),m=h('p',{class:'msg'});
   return h('form',{class:'card',onsubmit:async e=>{e.preventDefault();m.className='msg';m.textContent='';const name=u.value.trim();
     if(!NAME.test(name)){m.textContent='Kullanıcı adı 3–40 karakter olmalı (harf, rakam, . _ @ -).';return}
     if(n.value!==n2.value){m.textContent='Yeni şifreler eşleşmiyor.';return}
     if(n.value.length<10){m.textContent='Yeni şifre en az 10 karakter olmalı.';return}
-    try{const t=await eskiSifre(c.value);await kilitle(name,n.value,t);me.username=name;c.value=n.value=n2.value='';m.className='msg ok';m.textContent='Bilgileriniz bu cihazda güncellendi.'}catch(err){m.textContent=err.message}}},
+    try{const t=await eskiSifre(c.value);await girisKaydet(name,n.value,t);me.username=name;c.value=n.value=n2.value='';m.className='msg ok';m.textContent=ortakVar()?'Bilgileriniz güncellendi. Diğer cihazlarda 1–2 dakika içinde geçerli olur.':'Bilgileriniz bu cihazda güncellendi.'}catch(err){m.textContent=err.message}}},
     h('h3',{},'GİRİŞ BİLGİLERİ'),lbl('Kullanıcı adı',u),lbl('Mevcut şifre',c),
     h('div',{class:'grid2'},lbl('Yeni şifre',n,'En az 10 karakter.'),lbl('Yeni şifre (tekrar)',n2)),
     h('button',{class:'gb',type:'submit'},'Bilgileri Güncelle'),m,h('div',{style:'height:12px'}));
@@ -199,10 +211,10 @@ function accountCard(){
 function keyCard(){
   const c=inp('password','current-password'),k=inp('password','off'),m=h('p',{class:'msg'});
   return h('form',{class:'card',onsubmit:async e=>{e.preventDefault();m.className='msg';m.textContent='';
-    try{await eskiSifre(c.value);const t=k.value.trim();await sina(t);await kilitle(me.username,c.value,t);token=t;c.value=k.value='';m.className='msg ok';m.textContent='Yeni anahtar kaydedildi.';if(!site){SEC='genel';await loadApp()}}catch(err){m.textContent=err.message}}},
+    try{await eskiSifre(c.value);const t=k.value.trim();await sina(t);await girisKaydet(me.username,c.value,t);token=t;c.value=k.value='';m.className='msg ok';m.textContent='Yeni anahtar kaydedildi.';if(!site){SEC='genel';await loadApp()}}catch(err){m.textContent=err.message}}},
     h('h3',{},'ERİŞİM ANAHTARI'),lbl('Yönetici şifreniz',c),lbl('Yeni erişim anahtarı',k,'Anahtarın süresi dolunca yenisini buraya girin.'),
     h('button',{class:'gb',type:'submit'},'Anahtarı Değiştir'),m,
-    h('div',{style:'height:12px'}),h('button',{type:'button',class:'ob dz',onclick:()=>{if(confirm('Giriş bilgileri bu cihazdan silinsin mi? Site içeriği etkilenmez.')){sil();setDirty(false);location.reload()}}},'Bu cihazdan kaldır'));
+    h('div',{style:'height:12px'}),ortakVar()?null:h('button',{type:'button',class:'ob dz',onclick:()=>{if(confirm('Giriş bilgileri bu cihazdan silinsin mi? Site içeriği etkilenmez.')){sil();setDirty(false);location.reload()}}},'Bu cihazdan kaldır'));
 }
 boot();
 }
